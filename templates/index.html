@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berna Thomas | Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">BT<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>I'm <span>Berna Thomas</span></h1>
+
+            <h2>BCA Student | Aspiring Developer</h2>
+
+            <p class="hero-description">
+                A passionate computer applications student interested in
+                technology, creative problem-solving and building meaningful
+                digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/berna-thomas-77b459319/"
+                   target="_blank">LinkedIn ↗</a>
+
+                <a href="https://github.com/tberna-2006"
+                   target="_blank">GitHub ↗</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="{{ url_for('static', filename='images/Professional Portrait with Pearl Earrings.png') }}"
+                     alt="Berna Thomas">
+            </div>
+            <span class="image-decoration"></span>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    I am Berna Thomas, a final-year Bachelor of Computer
+                    Applications student at Bon Secours College for Women
+                    (Autonomous), Thanjavur.
+                </p>
+
+                <p>
+                    I have an interest in programming, web development,
+                    database management and emerging technologies. I enjoy
+                    learning new concepts and applying them through practical
+                    projects.
+                </p>
+
+                <p>
+                    Alongside technology, I enjoy drawing, painting,
+                    reading and exploring creative ideas. My goal is to
+                    continuously develop my technical and creative abilities.
+                </p>
+            </div>
+
+            <div class="about-highlight">
+                <span class="highlight-number">BCA</span>
+                <p>2024 – 2027</p>
+                <div class="small-line"></div>
+                <p>Learning. Creating. Growing.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I WORK WITH</p>
+            <h2>Technical <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-layout">
+
+            <div class="skill-group">
+                <h3>Programming Languages</h3>
+                <div class="skill-list">
+                    <span>Python</span>
+                    <span>Java</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Web Development</h3>
+                <div class="skill-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Flask</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Database Management</h3>
+                <div class="skill-list">
+                    <span>SQL</span>
+                    <span>DBMS</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Core Concepts</h3>
+                <div class="skill-list">
+                    <span>OOP</span>
+                    <span>Data Structures</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Tools & Platforms</h3>
+                <div class="skill-list">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+        <div class="section-heading">
+            <p class="eyebrow">SOME OF MY WORK</p>
+            <h2>Academic <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <span class="project-number">01</span>
+                <p class="project-category">JAVA</p>
+                <h3>Local Traffic Management System</h3>
+                <p>
+                    An academic project focused on traffic management
+                    concepts and the application of Java programming.
+                </p>
+                <span class="project-tech">Java</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-number">02</span>
+                <p class="project-category">DATA STRUCTURES</p>
+                <h3>Book Verse Management</h3>
+                <p>
+                    A project developed to explore data structures
+                    through a book management concept.
+                </p>
+                <span class="project-tech">Data Structures</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-number">03</span>
+                <p class="project-category">DISTRIBUTED TECHNOLOGIES</p>
+                <h3>Distributed Bus Transport Service System</h3>
+                <p>
+                    An academic project based on distributed technology
+                    concepts in a bus transport service system.
+                </p>
+                <span class="project-tech">Distributed Technologies</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-number">04</span>
+                <p class="project-category">CREATIVE MINI PROJECT</p>
+                <h3>Art Event</h3>
+                <p>
+                    A mini project based on an art event concept,
+                    combining creativity with digital development.
+                </p>
+                <span class="project-tech">Web Development</span>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- INTERNSHIP -->
+    <section id="experience" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">PRACTICAL LEARNING</p>
+            <h2>Internship <span>Experience</span></h2>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-top">
+                <div>
+                    <p class="project-category">FULL STACK DEVELOPMENT</p>
+                    <h3>Esoft IT Solutions</h3>
+                    <p class="muted">Trichy, Tamil Nadu</p>
+                </div>
+
+                <span class="date-tag">Nov – Dec 2025</span>
+            </div>
+
+            <div class="experience-divider"></div>
+
+            <p>
+                Completed a Full Stack Development internship course
+                at Esoft IT Solutions.
+            </p>
+
+            <p>
+                Practical work included an online registration website
+                for an art competition.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">CONTINUOUS LEARNING</p>
+            <h2>Courses & <span>Certifications</span></h2>
+        </div>
+
+        <div class="certification-list">
+
+            <div class="certification-item">
+                <span class="cert-icon">01</span>
+                <div>
+                    <h3>Responsible and Safe AI</h3>
+                    <p>NPTEL</p>
+                </div>
+            </div>
+
+            <div class="certification-item">
+                <span class="cert-icon">02</span>
+                <div>
+                    <h3>Programming with Python</h3>
+                    <p>NPTEL – Course completed</p>
+                </div>
+            </div>
+
+            <div class="certification-item">
+                <span class="cert-icon">03</span>
+                <div>
+                    <h3>Effective Speaking and Learning Skills</h3>
+                    <p>Wadhwani Foundation</p>
+                </div>
+            </div>
+
+            <div class="certification-item">
+                <span class="cert-icon">04</span>
+                <div>
+                    <h3>Problem Solving and Innovation</h3>
+                    <p>Wadhwani Foundation</p>
+                </div>
+            </div>
+
+            <div class="certification-item">
+                <span class="cert-icon">05</span>
+                <div>
+                    <h3>Financial Literacy</h3>
+                    <p>Wadhwani Foundation</p>
+                </div>
+            </div>
+
+            <div class="certification-item">
+                <span class="cert-icon">06</span>
+                <div>
+                    <h3>Self-Presentation</h3>
+                    <p>Wadhwani Foundation</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">MILESTONES</p>
+            <h2>Achievements & <span>Participation</span></h2>
+        </div>
+
+        <div class="achievement-card">
+            <p class="project-category">NATIONAL-LEVEL SYMPOSIUM</p>
+            <h3>CITA 2K26</h3>
+            <p>
+                Participated in the national-level symposium conducted
+                at Periyar Maniammai College of Engineering.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+            <h2>Educational <span>Background</span></h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="timeline-year">2024 – 2027</span>
+                <div>
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <p>Bon Secours College for Women (Autonomous)</p>
+                    <p class="muted">Thanjavur, Tamil Nadu</p>
+                    <span class="status-tag">Pursuing</span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-year">2024</span>
+                <div>
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <p>Auxilium Girls Higher Secondary School</p>
+                    <p class="muted">Percentage: 82%</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-year">2022</span>
+                <div>
+                    <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                    <p>Auxilium Girls Higher Secondary School</p>
+                    <p class="muted">Percentage: 91%</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- INTERESTS -->
+    <section id="interests" class="section interests-section">
+        <div class="section-heading">
+            <p class="eyebrow">BEYOND TECHNOLOGY</p>
+            <h2>Creative <span>Interests</span></h2>
+        </div>
+
+        <div class="interest-list">
+            <span>Drawing</span>
+            <span>Painting</span>
+            <span>Reading</span>
+            <span>Game Development</span>
+            <span>Graphic Design</span>
+            <span>Creative Exploration</span>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="section-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+
+        <p class="contact-description">
+            Have an opportunity, project idea or simply want to connect?
+            I'd be happy to hear from you.
+        </p>
+
+        <div class="contact-links">
+            <a href="mailto:tberna2006@gmail.com">Email Me ↗</a>
+
+            <a href="https://www.linkedin.com/in/berna-thomas-77b459319/"
+               target="_blank">LinkedIn ↗</a>
+
+            <a href="https://github.com/tberna-2006"
+               target="_blank">GitHub ↗</a>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Berna Thomas. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+</body>
+</html>
